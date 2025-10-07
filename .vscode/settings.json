@@ -1,0 +1,17 @@
+{
+    "sqltools.connections": [
+        {
+            "pgOptions": {
+                "ssl": {
+                    "rejectUnauthorized": true
+                }
+            },
+            "ssh": "Disabled",
+            "previewLimit": 50,
+            "server": "localhost",
+            "driver": "PostgreSQL",
+            "connectString": "postgres://0ef5a3ac2aad857d58b9e73d5dba907681e450ccfe5dc6696935112d633c555b:sk_FxPLcOMT6LPWFf2vpoJjS@db.prisma.io:5432/postgres?sslmode=require",
+            "name": "assetz-db"
+        }
+    ]
+}
