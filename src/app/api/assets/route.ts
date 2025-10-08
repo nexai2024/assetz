@@ -19,7 +19,7 @@ export async function GET(request: NextRequest) {
       },
       orderBy: { createdAt: 'desc' }
     })
-
+    console.log('Assets:', assets)
     return NextResponse.json({
       success: true,
       data: assets

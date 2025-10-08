@@ -15,13 +15,13 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className="antialiased">
+      <body className="antialiased"><StackTheme>
         <StackProvider app={stackClientApp}>
           <StackTheme>
             {children}
           </StackTheme>
         </StackProvider>
-      </body>
+      </StackTheme></body>
     </html>
   );
 }
