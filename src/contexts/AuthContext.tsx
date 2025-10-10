@@ -96,7 +96,7 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
               createdAt: new Date().toISOString(),
               updatedAt: new Date().toISOString(),
               lastSignInAt: new Date().toISOString(),
-              tenantId: "1",
+              tenantId: "cmgcm9vk70000y9fqenxaz29q",
             },
           })
           

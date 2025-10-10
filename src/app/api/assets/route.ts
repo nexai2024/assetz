@@ -47,7 +47,11 @@ export async function POST(request: NextRequest) {
         { status: 400 }
       )
     }
-
+    if (!user.tenantId) {
+      console.log("Tenant ID is not valid", user.tenantId)
+      throw new Error("Tenant Id is required")
+    }
+    console.log("Tenant ID: ", user.tenantId)
     const asset = await prisma.asset.create({
       data: {
         name,

@@ -13,17 +13,17 @@ const AddAssetModal = ({ isOpen, onClose, onAdd }) => {
   const assetType = watch('type');
 
   const assetTypes = [
-    { value: 'domain', label: 'Domain', icon: FiGlobe, description: 'Domain names and DNS records' },
-    { value: 'website', label: 'Website', icon: FiServer, description: 'Websites and web applications' },
-    { value: 'subdomain', label: 'Subdomain', icon: FiLink, description: 'Subdomains and sub-applications' },
-    { value: 'api', label: 'API', icon: FiCode, description: 'REST APIs and endpoints' },
-    { value: 'webhook', label: 'Webhook', icon: FiZap, description: 'Webhook endpoints and callbacks' },
-    { value: 'saas', label: 'SaaS', icon: FiCloud, description: 'Third-party SaaS services' },
-    { value: 'database', label: 'Database', icon: FiDatabase, description: 'Database servers and instances' },
-    { value: 'server', label: 'Server', icon: FiServer, description: 'Physical or virtual servers' },
-    { value: 'cdn', label: 'CDN', icon: FiGlobe, description: 'Content Delivery Networks' },
-    { value: 'email_service', label: 'Email Service', icon: FiMail, description: 'Email servers and services' },
-    { value: 'custom_app', label: 'Custom App', icon: FiSmartphone, description: 'Custom applications and tools' }
+    { value: 'DOMAIN', label: 'Domain', icon: FiGlobe, description: 'Domain names and DNS records' },
+    { value: 'WEBSITE', label: 'Website', icon: FiServer, description: 'Websites and web applications' },
+    { value: 'SUBDOMAIN', label: 'Subdomain', icon: FiLink, description: 'Subdomains and sub-applications' },
+    { value: 'API', label: 'API', icon: FiCode, description: 'REST APIs and endpoints' },
+    { value: 'WEBHOOK', label: 'Webhook', icon: FiZap, description: 'Webhook endpoints and callbacks' },
+    { value: 'SAAS', label: 'SaaS', icon: FiCloud, description: 'Third-party SaaS services' },
+    { value: 'DATABASE', label: 'Database', icon: FiDatabase, description: 'Database servers and instances' },
+    { value: 'SERVER', label: 'Server', icon: FiServer, description: 'Physical or virtual servers' },
+    { value: 'CDN', label: 'CDN', icon: FiGlobe, description: 'Content Delivery Networks' },
+    { value: 'EMAIL_SERVICE', label: 'Email Service', icon: FiMail, description: 'Email servers and services' },
+    { value: 'CUXTOM_APP', label: 'Custom App', icon: FiSmartphone, description: 'Custom applications and tools' }
   ];
 
   const onSubmit = async (data) => {
